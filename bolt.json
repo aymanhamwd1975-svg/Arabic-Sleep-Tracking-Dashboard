@@ -1,0 +1,4 @@
+{
+  "build": "docker build -t sleep-tracker .",
+  "start": "docker run -p 5000:5000 sleep-tracker"
+}
